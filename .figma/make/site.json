@@ -1,0 +1,10 @@
+{
+  "description": "Manage your money with KORVA: a fintech app for checking balances, reviewing transactions, and simulating transfers and bill payments in one place.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

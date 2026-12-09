@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Inter:Regular"; src: url("https://static.figma.com/font/Inter_1") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter:Medium"; src: url("https://static.figma.com/font/Inter_1") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans:Bold"; src: url("https://static.figma.com/font/PlusJakartaSans_wght__2") format("woff2"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans:ExtraBold"; src: url("https://static.figma.com/font/PlusJakartaSans_wght__2") format("woff2"); font-style: normal; font-weight: 800; font-display: swap; }
+
+@theme {
+  --color-ink: #0b1220;
+  --color-cloud: #f4f6f8;
+  --color-volt: #c8f135;
+  --color-indigo: #2b3a67;
+  --color-muted: #6b7280;
+  --color-line: #e1e6ef;
+  --font-body: "Inter:Regular", sans-serif;
+  --font-mediumface: "Inter:Medium", sans-serif;
+  --font-display: "Plus Jakarta Sans:Bold", sans-serif;
+  --font-balance: "Plus Jakarta Sans:ExtraBold", sans-serif;
+}
+
+@layer base {
+  button:not(:disabled) { cursor: pointer; }
+  :where(button, input, select, textarea, summary, a):focus-visible { outline: 2px solid #4865aa; outline-offset: 3px; }
+}
+
+.figma-custom-code-fragment {
+  display: contents;
+}
+
+.figma-bypass-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  font: 600 14px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.figma-bypass-link:focus {
+  transform: translateY(0);
+}
